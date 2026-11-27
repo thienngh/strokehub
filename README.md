@@ -1,4 +1,4 @@
-# StrokeHub
+# StrokeHub: Post-Stroke Assessment and Analysis
 
 **StrokeHub** is a rehab-style game platform developed by **Thien “Timmy” Nguyen Huu, Charles Zhang, Ryunosuke Suzuki, and Lily Duong**. The system turns movement and grip tracking into interactive gameplay using phone accelerometer motion, FSR grip sensing, camera-based motion capture, and machine learning to provide personalized feedback on motor-control patterns during simple games like **Flappy Bird** and **Pong**.
 
@@ -10,12 +10,10 @@ StrokeHub was built as a hackathon proof of concept for game-based movement asse
 
 ## Team
 
-StrokeHub was developed by:
-
-* Thien “Timmy” Nguyen Huu
-* Charles Zhang
-* Ryunosuke Suzuki
-* Lily Duong
+* **Thien “Timmy” Nguyen Huu:** Integrated both games into the platform, established the camera-tracking workflow for cross-checking phone motion, developed the sensing hardware, and analyzed the grip and motion signals.
+* **Charles Zhang:** Built NeuroFlap, the Flappy Bird–style game.
+* **Ryunosuke Suzuki:** Built AccelPong, the Pong-style game.
+* **Lily Duong:** Built the first version of the camera-tracking system and helped shape the hardware research.
 
 ---
 Notes: All the file names are Nervaflex because that was intended in the first place, but now they are all part of the StrokeHub now. 
